@@ -1,0 +1,98 @@
+{
+  "checkedAt": "2026-12-08",
+  "upstream": {
+    "repository": "https://github.com/dromara/go-view",
+    "revision": "7d88704d9c18fa8c11459fbf7a8b2fca5c4baea8",
+    "file": "GOVIEW-LICENSE.txt"
+  },
+  "packages": {
+    "css-render": {
+      "file": "CSS-RENDER-LICENSE.txt",
+      "source": "https://github.com/07akioni/css-render/blob/master/LICENSE"
+    },
+    "@css-render/plugin-bem": {
+      "file": "CSS-RENDER-LICENSE.txt",
+      "source": "https://github.com/07akioni/css-render/blob/master/LICENSE"
+    },
+    "@css-render/vue3-ssr": {
+      "file": "CSS-RENDER-LICENSE.txt",
+      "source": "https://github.com/07akioni/css-render/blob/master/LICENSE"
+    },
+    "@vicons/ionicons5": {
+      "file": "IONICONS-LICENSE.txt",
+      "source": "https://github.com/ionic-team/ionicons/blob/main/LICENSE"
+    },
+    "@vicons/carbon": {
+      "file": "CARBON-LICENSE.txt",
+      "source": "https://github.com/carbon-design-system/carbon/blob/main/LICENSE"
+    },
+    "@visactor/vchart": {
+      "file": "VCHART-LICENSE.txt",
+      "source": "https://github.com/VisActor/VChart/blob/v2.1.4/LICENSE"
+    },
+    "@visactor/vutils-extension": {
+      "file": "VCHART-LICENSE.txt",
+      "source": "https://github.com/VisActor/VChart/blob/v2.1.4/LICENSE"
+    },
+    "@visactor/vchart-theme": {
+      "file": "VCHART-THEME-LICENSE.txt",
+      "source": "https://github.com/VisActor/vchart-theme/blob/main/LICENSE"
+    },
+    "@visactor/vdataset": {
+      "file": "VUTIL-LICENSE.txt",
+      "source": "https://github.com/VisActor/VUtil/blob/main/LICENSE"
+    },
+    "@visactor/vlayouts": {
+      "file": "VUTIL-LICENSE.txt",
+      "source": "https://github.com/VisActor/VUtil/blob/main/LICENSE"
+    },
+    "@visactor/vscale": {
+      "file": "VUTIL-LICENSE.txt",
+      "source": "https://github.com/VisActor/VUtil/blob/main/LICENSE"
+    },
+    "@visactor/vutils": {
+      "file": "VUTIL-LICENSE.txt",
+      "source": "https://github.com/VisActor/VUtil/blob/main/LICENSE"
+    },
+    "@visactor/vrender": {
+      "file": "VRENDER-LICENSE.txt",
+      "source": "https://github.com/VisActor/VRender/blob/main/LICENSE"
+    },
+    "@visactor/vrender-animate": {
+      "file": "VRENDER-LICENSE.txt",
+      "source": "https://github.com/VisActor/VRender/blob/main/LICENSE"
+    },
+    "@visactor/vrender-components": {
+      "file": "VRENDER-LICENSE.txt",
+      "source": "https://github.com/VisActor/VRender/blob/main/LICENSE"
+    },
+    "@visactor/vrender-core": {
+      "file": "VRENDER-LICENSE.txt",
+      "source": "https://github.com/VisActor/VRender/blob/main/LICENSE"
+    },
+    "@visactor/vrender-kits": {
+      "file": "VRENDER-LICENSE.txt",
+      "source": "https://github.com/VisActor/VRender/blob/main/LICENSE"
+    },
+    "hel-micro-core": {
+      "file": "HEL-LICENSE.txt",
+      "source": "https://github.com/tnfe/hel/blob/master/LICENSE"
+    }
+  },
+  "icons": {
+    "uim": {
+      "file": "UNICONS-LICENSE.txt",
+      "source": "https://github.com/Iconscout/unicons/tree/v4.0.0",
+      "note": "Vendored monochrome SVGs from Apache-2.0 v4.0.0; not the differently licensed v4.2.0 icon set."
+    },
+    "line-md": {
+      "file": "LINE-MD-LICENSE.txt",
+      "source": "https://github.com/cyberalien/line-md/blob/master/license.txt"
+    },
+    "wi": {
+      "file": "OFL-1.1.txt",
+      "source": "https://github.com/erikflowers/weather-icons#licensing",
+      "note": "Weather Icons by Erik Flowers; original icon designs by Lukas Bischoff; SIL OFL 1.1."
+    }
+  }
+}

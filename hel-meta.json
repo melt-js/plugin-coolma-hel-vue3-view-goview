@@ -1,0 +1,61 @@
+{
+  "app": {
+    "name": "plugin-coolma-hel-vue3-view-goview",
+    "app_group_name": "plugin-coolma-hel-vue3-view-goview",
+    "git_repo_url": "https://github.com/melt-js/plugin-coolma-hel-vue3-view-goview",
+    "online_version": "0.1.1",
+    "build_version": "0.1.1",
+    "platform": "static",
+    "create_at": "2026-12-08T15:20:37.602Z"
+  },
+  "version": {
+    "plugin_ver": "5.4.3",
+    "extract_mode": "build",
+    "sub_app_name": "",
+    "sub_app_version": "plugin-coolma-hel-vue3-view-goview@0.1.1",
+    "version_tag": "0.1.1",
+    "src_map": {
+      "webDirPath": "https://melt-js.github.io/plugin-coolma-hel-vue3-view-goview/",
+      "htmlIndexSrc": "",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [
+        "https://melt-js.github.io/plugin-coolma-hel-vue3-view-goview/assets/style.css"
+      ],
+      "chunkJsSrcList": [
+        "https://melt-js.github.io/plugin-coolma-hel-vue3-view-goview/assets/index.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "https://melt-js.github.io/plugin-coolma-hel-vue3-view-goview/assets/index.js",
+            "defer": "defer"
+          }
+        }
+      ],
+      "bodyAssetList": []
+    },
+    "html_content": "",
+    "create_at": "2026-12-08T15:20:37.602Z",
+    "desc": "HEL 远程视图：由 dromara/go-view 抽出的拖拽式数据可视化大屏，接管 Coolma 整窗内容区，数据内置 mock，无后端依赖",
+    "view": {
+      "schema_version": 3,
+      "kind": "view",
+      "descriptor_url": "https://melt-js.github.io/plugin-coolma-hel-vue3-view-goview/view.json",
+      "descriptor_sha256": "dbc447458a8821ea08763e3ecb06b9b88e5ca1e6a7c3ef6a71fb0abda628c8f4",
+      "id": "plugin-coolma-hel-vue3-view-goview",
+      "runtime": "vue3",
+      "view_api_range": "^1.0.0",
+      "targets": [
+        "window"
+      ],
+      "export_name": "viewDefinition"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "kind": "view",
+  "id": "plugin-coolma-hel-vue3-view-goview",
+  "name": "GoView 大屏",
+  "description": "由 dromara/go-view 抽出的拖拽式数据可视化大屏：项目列表、画布编辑器、物料库、发布预览与 Monaco 代码编辑全部在包内，数据走内置 mock，不依赖后端。",
+  "compatibility": {
+    "hostId": "coolma.desktop.vue3",
+    "viewApiRange": "^1.0.0",
+    "runtime": "vue3",
+    "vueRange": ">=3.5.0 <4.0.0"
+  },
+  "targets": [
+    {
+      "id": "window",
+      "layout": "GoViewLayout",
+      "role": "view",
+      "required": true,
+      "description": "接管顶栏下方内容区，保留宿主顶栏及视图切换入口"
+    }
+  ],
+  "entry": {
+    "title": "GoView 大屏",
+    "icon": "dashboard",
+    "order": 5
+  },
+  "capabilities": [],
+  "exports": {
+    "viewDefinition": "viewDefinition",
+    "layout": "GoViewLayout"
+  },
+  "slots": [],
+  "assets": [],
+  "theme": {
+    "modes": [
+      "light",
+      "dark"
+    ],
+    "defaultMode": "dark",
+    "tokens": {
+      "accentSeed": "#2681f2",
+      "primary": "#2681f2",
+      "onPrimary": "#ffffff",
+      "background": "#18181c",
+      "surface": "#232324",
+      "sidebar": "#1f1f23",
+      "text": "#ffffff",
+      "textMuted": "#a3a3a3",
+      "border": "rgba(255, 255, 255, 0.12)",
+      "hover": "rgba(255, 255, 255, 0.08)",
+      "selection": "rgba(38, 129, 242, 0.24)",
+      "primarySoft": "#1d3355",
+      "codeBackground": "rgba(255, 255, 255, 0.06)"
+    },
+    "palette": [
+      {
+        "hex": "#18181c",
+        "weight": 0.4
+      },
+      {
+        "hex": "#232324",
+        "weight": 0.3
+      },
+      {
+        "hex": "#2681f2",
+        "weight": 0.2
+      },
+      {
+        "hex": "#ffffff",
+        "weight": 0.1
+      }
+    ],
+    "preferences": {}
+  },
+  "attribution": {
+    "upstream": "https://gitee.com/dromara/go-view",
+    "author": "dromara",
+    "version": "1.3.2",
+    "note": "保留 GoView 上游 MIT 许可声明。"
+  },
+  "distribution": {
+    "visibility": "public",
+    "publish": true,
+    "offline": true,
+    "note": "纯静态快照：数据来自内置 mock，启用前不下载任何远程物料。"
+  },
+  "license": {
+    "code": "MIT",
+    "note": "上游 dromara/go-view 为 MIT。"
+  },
+  "version": "0.1.1"
+}
