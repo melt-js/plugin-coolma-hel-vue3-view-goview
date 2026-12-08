@@ -1,11 +1,3 @@
----
-title: LICENSE
-date: 2026-09-13 09:58:42
-permalink: /pages/745108/
-categories:
-tags:
-  - 
----
 The MIT License (MIT)
 
 Copyright (c) 2014-present yiminghe

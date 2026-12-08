@@ -6,7 +6,7 @@
     "online_version": "0.1.1",
     "build_version": "0.1.1",
     "platform": "static",
-    "create_at": "2026-12-08T15:20:37.602Z"
+    "create_at": "2026-12-08T18:42:10.417Z"
   },
   "version": {
     "plugin_ver": "5.4.3",
@@ -42,7 +42,7 @@
       "bodyAssetList": []
     },
     "html_content": "",
-    "create_at": "2026-12-08T15:20:37.602Z",
+    "create_at": "2026-12-08T18:42:10.417Z",
     "desc": "HEL 远程视图：由 dromara/go-view 抽出的拖拽式数据可视化大屏，接管 Coolma 整窗内容区，数据内置 mock，无后端依赖",
     "view": {
       "schema_version": 3,
